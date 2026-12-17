@@ -1,12 +1,15 @@
-import { pool } from "./infrastructures/typeorm/database";
+import { dataSource } from "./infrastructures/typeorm/database";
 
 async function main() {
-  try {
-    const result = await pool.query("SELECT NOW()");
-    console.log("Connexion PostgreSQL réussie !");
-  } catch (error) {
-    console.error("Erreur de connexion :", error);
-  }
+    try {
+        await dataSource.initialize();
+        console.log("Connexion à PostgreSQL réussie !");
+        const result = await dataSource.query("SELECT NOW()");
+        console.log("Résultat :", result);
+
+    } catch (error) {
+        console.error("Erreur de connexion :", error);
+    }
 }
 
 main();

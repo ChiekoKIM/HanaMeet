@@ -20,9 +20,10 @@ export const dataSource = new DataSource({
   port: 5432,
   username: "hanameet-bdd",
   password: "hanameet1234",
+  database: "hanameet",
   synchronize: true,
   logging: false,
-  entities: ["src/infrastructure/typeorm/entities/*.{ts,js}"],
+  entities: ["src/infrastructures/typeorm/entities/*.{ts,js}"],
   migrations: [],
   subscribers: [],
 });
