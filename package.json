@@ -18,6 +18,10 @@
   },
   "homepage": "https://github.com/ChiekoKIM/HanaMeet#readme",
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "typeorm": "^1.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
