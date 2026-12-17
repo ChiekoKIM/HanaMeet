@@ -1,4 +1,4 @@
-import { pool } from "./db/database";
+import { pool } from "./src/db/database";
 
 async function main() {
   try {
