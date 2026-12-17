@@ -5,7 +5,7 @@ export class ValidateUserUseCase implements IUseCase<UserEntity, boolean> {
     constructor(
         protected repository: IUserRepository,
         protected validator: IValidator<UserEntity, boolean>,
-    )
+    ) {};
 
     async execute(user: UserEntity): Promise<boolean> {
         const isValid = await this.validator.validate(user);
