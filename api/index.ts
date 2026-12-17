@@ -1,4 +1,4 @@
-import { pool } from "./src/db/database";
+import { pool } from "./infrastructures/typeorm/database";
 
 async function main() {
   try {
